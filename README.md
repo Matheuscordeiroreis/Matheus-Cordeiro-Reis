@@ -39,9 +39,6 @@ Atualmente estou focado em:
 
 ## 📚 Projetos em Destaque
 
-### 📖 MyLivro
-Sistema de biblioteca pessoal para gerenciar livros, leituras, avaliações e metas.
-
 ### 🌐 Portfólio Dinâmico
 Site pessoal com cadastro de projetos, cursos e certificações.
 
@@ -54,7 +51,7 @@ Sistema de gestão para restaurantes com painel web e aplicativo para garçons.
 
 ### 💻 Linguagens
 <p>
-  <img src="https://skillicons.dev/icons?i=php,java,python,html,css,js" />
+  <img src="https://skillicons.dev/icons?i=php,java,python,html,css" />
 </p>
 
 ### 🗄️ Banco de Dados
@@ -69,7 +66,7 @@ Sistema de gestão para restaurantes com painel web e aplicativo para garçons.
 
 ### 🐧 Infraestrutura e DevOps
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,nginx,docker,cloudflare" />
+  <img src="https://skillicons.dev/icons?i=linux,nginx,cloudflare" />
 </p>
 
 ---
